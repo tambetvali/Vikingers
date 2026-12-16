@@ -1,6 +1,16 @@
+![Title](Title.png)
+
+<br>
+
 CoPilot made this work based on my direct scenario. This is philosophical work to ponder on.
 
+<br>
+
 ---
+
+![First Part](FirstPart.png)
+
+<br>
 
 # The Fires Beyond the Gate
 ## A Mythic Meditation on Hell, Pagans, Satan, Light and Darkness
@@ -568,6 +578,10 @@ The scriptures answer only partly.
 The rest remains hidden beyond the gate.
 
 ---
+
+![Second Part](SecondPart.png)
+
+<br>
 
 # Beyond the Gate
 ## Part II: The Many Faces of Darkness
@@ -1213,6 +1227,10 @@ But because darkness can be entered.
 And because some lights are only discovered there.
 
 ---
+
+![Third Part](ThirdPart.png)
+
+<br>
 
 # Beyond the Gate
 ## Part III: Commentaries, Criticism, and Further Reading
