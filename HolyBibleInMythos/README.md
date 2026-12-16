@@ -1791,4 +1791,4 @@ But because generation after generation chooses to carry the flame a little furt
 
 <br>
 
-![Ending](Gfx/Ending.png)
+![Ending](Gfx/Ending.jpeg)
