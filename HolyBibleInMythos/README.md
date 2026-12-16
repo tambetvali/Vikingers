@@ -1,4 +1,4 @@
-![Title](Title.png)
+![Title](Gfx/Title.png)
 
 <br>
 
@@ -8,7 +8,7 @@ CoPilot made this work based on my direct scenario. This is philosophical work t
 
 ---
 
-![First Part](FirstPart.png)
+![First Part](Gfx/FirstPart.png)
 
 <br>
 
@@ -579,7 +579,7 @@ The rest remains hidden beyond the gate.
 
 ---
 
-![Second Part](SecondPart.png)
+![Second Part](Gfx/SecondPart.png)
 
 <br>
 
@@ -1228,7 +1228,7 @@ And because some lights are only discovered there.
 
 ---
 
-![Third Part](ThirdPart.png)
+![Third Part](Gfx/ThirdPart.png)
 
 <br>
 
@@ -1786,3 +1786,9 @@ Not because darkness disappears.
 Not because light wins permanently.
 
 But because generation after generation chooses to carry the flame a little further into the night.
+
+---
+
+<br>
+
+![Ending](Gfx/Ending.png)
